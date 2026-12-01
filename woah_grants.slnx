@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="woah_grants.client/woah_grants.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="woah_grants.Server/woah_grants.Server.csproj" />
+</Solution>
