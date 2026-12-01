@@ -4,6 +4,8 @@ A small web app for poking around US federal grant data. Pick a state to see the
 
 Grant data comes from the [USAspending API](https://api.usaspending.gov). Summaries are written by Google's Gemini, and the yearly funding math is done in code, not by the model.
 
+<img width="680" height="612" alt="woah_grants-demo" src="https://github.com/user-attachments/assets/51f6d51c-4e94-470a-b96d-f9e73a4ab4d4" />
+
 ## How it works
 
 - **Server** (ASP.NET Core, .NET 10): calls USAspending for grant data and Gemini for summaries. It also serves the frontend.
